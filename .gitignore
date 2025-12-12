@@ -1,0 +1,26 @@
+# TCL specific
+*.tm
+*.tcl~
+
+# Editor files
+*~
+*.swp
+*.swo
+.*.swp
+
+# IDE
+.idea/
+.vscode/
+*.sublime-*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test output
+*.log
+*.out
+
+# Temporary files
+tmp/
+temp/
